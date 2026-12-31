@@ -48,6 +48,7 @@
 
 - [AIMP](http://www.aimp.ru/) - 32 bit audio processing and multi-format playback. ![Freeware][freeware icon]
 - [Audacity](http://audacityteam.org/) - Free, open source, cross-platform software for recording and editing sounds. [![Open-Source Software][oss icon]](https://github.com/audacity/audacity) ![Freeware][freeware icon]
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows desktop app that extracts 192 kbps MP3 audio from videos, with a batch queue and an optional trim-before-extract editor. [![Open-Source Software][oss icon]](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) ![Freeware][freeware icon]
 - [AudioNodes](https://audionodes.com/) - Modular audio production suite with multi-track audio mixing, audio effects, parameter automation, MIDI editing, synthesis, cloud production, and more. ![Freeware][freeware icon]
 - [CDex](http://www.cdex.fr/) - CD Ripper (French site, English program). ![Freeware][freeware icon]
 - [Dopamine](http://www.digimezzo.com/software/dopamine/) - An audio player which tries to make organizing and listening to music as simple and pretty as possible. ![Freeware][freeware icon]
